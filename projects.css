@@ -1,0 +1,91 @@
+/* ✅ Body */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: aqua;
+}
+
+/* ✅ Navbar */
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.nav-left {
+  font-size: 28px;
+  font-weight: bold;
+  color: crimson;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: crimson;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 10px 18px;
+  margin: 5px;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  background-color: crimson;
+  color: white;
+}
+
+/* ✅ Page Title */
+.page-title {
+  text-align: center;
+  font-size: 40px;
+  margin-top: 30px;
+  color: black;
+}
+
+/* ✅ Projects Container */
+.projects-container {
+  width: 85%;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* ✅ Project Card */
+.project-card {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 20px;
+  padding: 20px;
+  gap: 25px;
+  transition: 0.3s;
+}
+
+/* Hover Effect */
+.project-card:hover {
+  background: crimson;
+  color: white;
+  transform: scale(1.02);
+}
+
+/* ✅ Project Image */
+.project-card img {
+  width: 250px;
+  height: 180px;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+/* ✅ Project Info */
+.project-info h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.project-info p {
+  font-size: 16px;
+  line-height: 1.6;
+}

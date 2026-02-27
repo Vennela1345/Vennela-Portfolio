@@ -1,0 +1,76 @@
+/* ✅ Body */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: aqua;
+  font-family: Arial, sans-serif;
+}
+
+/* ✅ Navbar Container */
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+/* Left Name */
+.nav-left {
+  font-size: 28px;
+  font-weight: bold;
+  color: crimson;
+}
+
+/* Navbar Links */
+.navbar a {
+  text-decoration: none;
+  color: crimson;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 10px 18px;
+  margin: 5px;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+/* Hover Effect */
+.navbar a:hover {
+  background-color: crimson;
+  color: white;
+}
+
+/* ✅ Page Title */
+.page-title {
+  text-align: center;
+  font-size: 40px;
+  margin-top: 30px;
+  color: black;
+}
+
+/* ✅ Certifications List */
+.certifications-list {
+  width: 80%;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Each Certification Link */
+.certifications-list a {
+  background: rgba(255, 255, 255, 0.25);
+  padding: 15px;
+  border-radius: 15px;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  color: black;
+  transition: 0.3s;
+}
+
+/* Hover Effect */
+.certifications-list a:hover {
+  background: crimson;
+  color: white;
+  transform: scale(1.03);
+}
